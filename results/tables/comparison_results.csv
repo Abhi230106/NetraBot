@@ -1,0 +1,10 @@
+Metric,Fixed Policy,Q-Learning
+Accuracy (%),79.1,100.0
+Correct PASS Rate (%),61.08,100.0
+Correct FAIL Rate (%),100.0,100.0
+False PASS Rate (%),0.0,0.0
+False FAIL Rate (%),38.92,0.0
+Average Reward,0.47,10.0
+Average Steps,3.1,1.0
+Average Inspection Cost,4.31,0.0
+Success Rate (%),79.1,100.0
